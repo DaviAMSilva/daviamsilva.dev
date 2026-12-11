@@ -72,7 +72,7 @@ Pertence ao espectro autista (CID 10 F84.0), com grau leve.
 
 ### Escola Estadual José Pinto Neto
 
-*Ensino Fundamental, 1º até 8º ano — Central de Minas (2020 – 2023)*
+*Ensino Fundamental, 1º até 8º ano — Central de Minas (2008 – 2015)*
 { style="color: var(--md-default-fg-color--light)" }
 
 ### Escola Estadual Agripino Vilas Novas
